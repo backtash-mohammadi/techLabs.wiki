@@ -1,3 +1,5 @@
+# work with branches and vs code
+
 # Erstelle neuen branch:
 * z.B. über die Git homepage "new branch" klicken
 * main als Quelle wählen,
