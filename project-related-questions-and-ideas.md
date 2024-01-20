@@ -1,0 +1,3 @@
+- Was machen wir mit den Daten?
+- Welche Daten sind überhaupt relevant?
+- Wie filtern/ säubern/ analysieren wir die Daten?
